@@ -2,8 +2,6 @@
 
 An Excel-based analytics dashboard that turns raw Google Analytics session data (Feb–May) into an interactive, visual summary of site traffic — top countries, top referral sources, bounce rates, and monthly trends.
 
-![Uploading Dashboard.png…]()
-
 
 ---
 
